@@ -17,7 +17,7 @@ To release a new version of the KIELER Pragmatics bundles and features,
 please follow the following steps. They are similar to the steps for a
 semantics release, with some small differences:
 
-1.  **Set version numbers.**The pragmatics plugins and features share a
+1.  **Set version numbers.** The pragmatics plugins and features share a
     common version number corresponding to the current release. All
     plugins should have the version number of one minor version higher
     than the previous release (see [Semantic
