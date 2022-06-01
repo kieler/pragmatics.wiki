@@ -36,14 +36,7 @@ semantics release, with some small differences:
 >     build to make sure that plugin names and provider names are set
 >     correctly.
 
-    |There are some external bundles and features in the pragmatics
-    repository not in the `schema de.cau.cs.kieler.*` that are built and
-    hosted with a pragmatics release. Their version should stay the same
-    as where it came from. The script does not update those fixed
-    versions, except for the
-    `build/de.cau.cs.kieler.pragmatics.repository/category.xml` file.
-    Correct the version number manually there or correct the script to
-    exclude that file and remove this note.|
+    |There are some external bundles and features in the pragmatics repository not in the schema de.cau.cs.kieler.* that are built and hosted with a pragmatics release. Their version should stay the same as where it came from. The script does not update those fixed versions, except for the build/de.cau.cs.kieler.pragmatics.repository/category.xml file. Correct the version number manually there or correct the script to exclude that file and remove this note.|
     |----|
 
 2.  **Check if all plug-ins to be released are contained in a feature.**
