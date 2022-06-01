@@ -102,13 +102,13 @@ semantics release, with some small differences:
 
 12. **Publish release nodes and update download links in:**
     -   [Pragmatics Update
-        Site](https://rtsys.informatik.uni-kiel.de/confluence/x/aoSQ)
-    -   [Release Notes](Release_Notes)
+        Site]()
+    -   [Release Notes]()
 
 13. **~~Close the Jira version, set the new default version, and add a new
     version.~~**
 
-    > Please note that the Bamboo CI Pipeline was discontinued
+    > Please note that the Jira ticket system was discontinued
 
 14. **Create a new Stream for the release in the Oomph setup.**
 
