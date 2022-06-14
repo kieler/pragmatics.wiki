@@ -34,7 +34,7 @@ Plugins
     The [Graph Modeling
     Language](https://en.wikipedia.org/wiki/Graph_Modelling_Language) .
 -   `de.cau.cs.kieler.formats.graphml`  
-    The [Graph Markup Language](index).
+    The Graph Markup Language.
 -   `de.cau.cs.kieler.formats.json`  
     [JSON
     graph](https://www.eclipse.org/elk/documentation/tooldevelopers/graphdatastructure/jsonformat.html)
@@ -44,10 +44,9 @@ Plugins
     KlighdGraph.
 -   `de.cau.cs.kieler.formats.ogml`  
     OGDF's [Open Graph Markup
-    Language](http://www.ogdf.net/lib/exe/fetch.php/documentation.pdf).
+    Language](http://www.ogdf.net/).
 -   `de.cau.cs.kieler.formats.svg`  
-    Simple SVG rendering.  
-      
+    Simple SVG rendering.        
 -   `de.cau.cs.kieler.export`  
     Allows to perform graph format conversion within an Eclipse instance
     and for larger sets of graphs at once.
