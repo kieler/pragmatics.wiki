@@ -12,13 +12,13 @@ Within Eclipse, a format conversion can either be triggered through the
 context menu or through the export wizard as shown in the following
 screenshots.
 
-<img src="attachments/40075277/40075295.png" height="250" />
+<img src="40075277/40075295.png" height="250" />
 
-<img src="attachments/40075277/40075296.png" height="250" />
+<img src="40075277/40075296.png" height="250" />
 
-<img src="attachments/40075277/40075297.png" height="250" />
+<img src="40075277/40075297.png" height="250" />
 
-<img src="attachments/40075277/40075298.png" height="250" />
+<img src="40075277/40075298.png" height="250" />
 
 Plugins
 -------
