@@ -1,11 +1,6 @@
-Release Process
-===============
 
 This document guides you through the steps needed for releasing a new
 version of KIELER.
-
-Prerequisites
--------------
 
 You will need a terminal application and a user account on the RTSYS
 servers.
