@@ -68,43 +68,22 @@ semantics release, with some small differences:
     ensure your release-branch can build successfully to avoid needing
     to commit multiple 'build fixed'-commits until the branch is ready.
 
-7.  **~~Tell Bamboo to build the release.~~** Configure the build plan
+7.  **~~Tell GitHub Actions to build the release.~~** Configure the build plan
     Pragmatics Updatesite Release YYYY-MM of the last release to build
-    the new one. Change the following settings:
+    the new one by manually triggering the workflow run.
+    Currently this also requires manually uploading the release artifact from the release build to our server.
 
-    -   KIELER Pragmatics Release Repository (to the new corresponding
-        release branch)
-    -   *pragmaticsReleaseVersion* Variable
-    -   Plan name
 
-    > Please note that the Bamboo CI Pipeline was discontinued
-
-8.  **Publish a few release candidates for testing.** Test! One aspect
-    of testing is to assign demo videos to everyone to walk through.
-    Make sure to create tickets for them so that everyone records his
-    findings somewhere.
-
-9.  **Proclaim a commit freeze on the release branch.** Once all tickets
-    are fixed, no one has any business pushing stuff into the release
-    branch anymore!
-
-10. **Update top-level update site.** This is done by adding the new
+8. **Update top-level update site.** This is done by adding the new
     update site URL to `compositeArtifacts.xml` and
     `compositeContent.xml`. These two files are in
     `/home/kieler/public_html/updatesite`.
 
-11. **Create a tag of the release.**
+9. **Create a tag of the release.**
 
-12. **Publish release nodes and update download links in:**
+10. **Publish release nodes and update download links in:**
     -   [Pragmatics Update
         Site]()
     -   [Release Notes]()
 
-13. **~~Close the Jira version, set the new default version, and add a new
-    version.~~**
-
-    > Please note that the Jira ticket system was discontinued
-
-14. **Create a new Stream for the release in the Oomph setup.**
-
-15. **Send the word out to the mailing list and do a release party!**
+11. **Create a new Stream for the release in the Oomph setup.**
