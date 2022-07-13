@@ -81,9 +81,6 @@ semantics release, with some small differences:
 
 9. **Create a tag of the release.**
 
-10. **Publish release nodes and update download links in:**
-    -   [Pragmatics Update
-        Site]()
-    -   [Release Notes]()
+10. **Publish release notes and update download links as a GitHub release.**
 
 11. **Create a new Stream for the release in the Oomph setup.**
