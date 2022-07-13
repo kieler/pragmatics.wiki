@@ -60,7 +60,7 @@ semantics release, with some small differences:
 5.  **Configure the build files in the repository.**  The build
     instruction in the repository must be configured for the release
     build. To apply the configuration do the same thing as in [this
-    commit](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/commits/a6a64cd71ab7895f800f4642bfeb1b91e9fb5b06)
+    commit](https://github.com/kieler/pragmatics/commit/e8a9e8629f8f899f04ab2275011ed4b2f951d629)
     on the release branch. Make sure to update all associate sites to
     their release that you want to depend on.
 
