@@ -68,7 +68,7 @@ semantics release, with some small differences:
     ensure your release-branch can build successfully to avoid needing
     to commit multiple 'build fixed'-commits until the branch is ready.
 
-7.  **~~Tell GitHub Actions to build the release.~~** Configure the build plan
+7.  **Tell GitHub Actions to build the release.** Configure the build plan
     Pragmatics Updatesite Release YYYY-MM of the last release to build
     the new one by manually triggering the workflow run.
     Currently this also requires manually uploading the release artifact from the release build to our server.
