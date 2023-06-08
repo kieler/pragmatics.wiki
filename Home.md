@@ -82,6 +82,12 @@ semantics release, with some small differences:
     `compositeContent.xml`. These two files are in
     `/home/kieler/public_html/updatesite`.
 
-9. **Create a tag of the release.**
+9. Stage the Maven artifacts by locally running this on the release branch: `mvn clean deploy -P pragmatics,release` (only works if you have the GPG key and Sonatype login/pw, see KLighD's release guide.
 
-10. **Publish release notes and update download links as a GitHub release.**
+10. On Sonatype's [staging repository](https://s01.oss.sonatype.org/#stagingRepositories), make sure that you manually delete all unneeded Eclipse artifacts, that includes the *repository*, *target platform*, all *features*, and the *test*, *plugins*, and *features* folders. Only the plugins and the *pragmatics* artifact should remain.
+
+11. Release the Maven artifacts
+
+12. **Create a tag of the release.**
+
+13. **Publish release notes and update download links as a GitHub release.**
