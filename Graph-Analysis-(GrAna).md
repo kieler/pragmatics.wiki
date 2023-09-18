@@ -6,10 +6,9 @@ Related Theses:
 
 The Graph Analysis (GrAna) project allows to examine a broad variety of structural properties of a graph (node count, edge count, etc.) as well as properties of the final drawing (area, edge crossings, etc.). An analysis can either be performed on a single graph or batch-like on large collections of graphs, in which case the results are written to a file. We support a variety of input formats, namely every format our formats service knows about.
 
-1. [Downloads](https://github.com/kieler/pragmatics/wiki/XXX#downloads)
-2. [Using the VS Code extensions](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#using-the-vs-code-extensions)
-3. [Modeling SCCharts](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#modeling-sccharts)
-4. [Known Problems](https://github.com/kieler/semantics/wiki/VS-Code-Extensions#known-problems)
+1. [Single Graphs Within the Editor](https://github.com/kieler/pragmatics/wiki/Graph-Analysis-(GrAna)#single-graphs-within-the-editor)
+2. [Batch Executions](https://github.com/kieler/pragmatics/wiki/Graph-Analysis-(GrAna)#batch-executions)
+3. [Required Plugins](https://github.com/kieler/pragmatics/wiki/Graph-Analysis-(GrAna)#required-plugins)
 
 A word of warning. Please scrutinize any results you get from GrAna. A lot of the existing analyses were written with certain graphs structures and use cases in mind. For instance, if the analysis does not account for self loops but your graph contains them, the results might be wrong.
 
@@ -124,12 +123,8 @@ The following series of screenshots illustrates the process of using the wizard.
 
 # Required Plugins
 
-* 
-
-Core:
-    *  
-
-      de.cau.cs.kieler.grana
+* Core:
+    *  `de.cau.cs.kieler.grana`
 * Textual DSL:
     * `de.cau.cs.kieler.config.text`
     * `de.cau.cs.kieler.config.text.ide`
