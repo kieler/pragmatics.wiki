@@ -71,10 +71,8 @@ semantics release, with some small differences:
     ensure your release-branch can build successfully to avoid needing
     to commit multiple 'build fixed'-commits until the branch is ready.
 
-7.  **Tell GitHub Actions to build the release.** Configure the build plan
-    Pragmatics Updatesite Release YYYY-MM of the last release to build
-    the new one by manually triggering the workflow run.
-    Currently this also requires manually uploading the release artifact from the release build to our server.
+7.  **Tell GitHub Actions to build the release.** Trigger a manual GH Actions build on the branch.
+    Currently this also requires manually uploading the release artifact from the release build to our server. (kieler@aeon, push to http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/)
 
 
 8. **Update top-level update site.** This is done by adding the new
